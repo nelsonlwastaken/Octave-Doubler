@@ -20,9 +20,9 @@ Octave Doubler automatically adds another note at a selected octave whenever you
 
 ## Installation
 
-1. Download `OctaveDoubler.qml` from the Releases section.
+1. Download `Octave.Doubler.qml` from the Releases section.
 2. Locate your MuseScore Plugins folder.
-3. Copy `OctaveDoubler.qml` into that folder.
+3. Copy `Octave.Doubler.qml` into that folder.
 4. Restart MuseScore Studio.
 5. Open **Plugins → Manage Plugins**.
 6. Enable **Octave Doubler**.
