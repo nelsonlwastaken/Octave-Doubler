@@ -42,11 +42,17 @@ Click **DOUBLING OFF** to stop automatic doubling.
 
 ## Version
 
-**Current Version: 1.2**
+**Current Version: 1.0**
+
+First public release of Octave Doubler.
+
+## Compatibility
+
+Tested with MuseScore Studio 4.7.8.
 
 ## Project Status
 
-Octave Doubler is an experimental community plugin project. It has been tested with MuseScore Studio 4.7.8.
+Octave Doubler is an experimental community plugin project. Please test it on a copy of your score before using it in important projects.
 
 ## Credits
 
